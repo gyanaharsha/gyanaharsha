@@ -10,11 +10,11 @@ I'm a computer science graduate in Hyderabad, looking for an entry-level SOC ana
 **What I'm studying**
 
 - Cyber Security Professional course at HackerSchool, Hyderabad
-- Google Cybersecurity Certificate, four of eight courses finished
 
 **Before this**
 
-- Java intern at Ericsson and cybersecurity intern at Cisco
+- Google Cybersecurity Certificate, completed in 2026
+- Java intern at Ericsson
 - Co-author of an [IEEE paper](https://doi.org/10.1109/ICCCNT54827.2022.9984502) on detecting chest conditions from medical images
 
 Email: gyanaharsha.neeli@gmail.com. LinkedIn: [gyanaharsha](https://www.linkedin.com/in/gyanaharsha/).
